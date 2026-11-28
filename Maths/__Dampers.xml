@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<Maths Locale="English_United States.1252" DefaultLocale="C" Id="__Dampers">
+ <MathConstants>
+  <MathConstant Name="Damper Derivative Dt" Value="0.1" Unit="s"/>
+  <MathConstant Name="Damper Smooth Dt" Value="0.3" Unit="s"/>
+ </MathConstants>
+ <MathItems>
+  <MathExpression Id="Damper Pos FC Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="smooth('Damper Pos FC' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos FL Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="smooth('Damper Pos FL' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos FR Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="smooth('Damper Pos FR' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos RC Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="smooth('Damper Pos RC' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos RL Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="smooth('Damper Pos RL' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos RR Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="smooth('Damper Pos RR' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos F Avg" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="0.5 * ('Damper Pos FL' [mm] + 'Damper Pos FR' [mm])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos R Avg" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="0.5 * ('Damper Pos RL' [mm] + 'Damper Pos RR' [mm])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos F Avg Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="smooth('Damper Pos F Avg' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Pos R Avg Smooth" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="smooth('Damper Pos R Avg' [mm], 'Damper Smooth Dt' [s])" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Damper Rate FC" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="derivative('Damper Pos FC' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate FL" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="derivative('Damper Pos FL' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate FR" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="derivative('Damper Pos FR' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RC" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="derivative('Damper Pos RC' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RL" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="derivative('Damper Pos RL' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RR" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="derivative('Damper Pos RR' [mm], 'Damper Derivative Dt' [s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate FL Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="abs('Damper Rate FL' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate FR Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="abs('Damper Rate FR' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate FC Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="abs('Damper Rate FC' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RL Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="abs('Damper Rate RL' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RR Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="abs('Damper Rate RR' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate RC Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="abs('Damper Rate RC' [mm/s])" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate F Avg" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="('Damper Rate FL Unsigned' [mm/s] + 'Damper Rate FR Unsigned' [mm/s]) / 2" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate R Avg" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="('Damper Rate RL Unsigned' [mm/s] + 'Damper Rate RR Unsigned' [mm/s]) / 2" SampleRate="0" Unit="mm/s"/>
+ </MathItems>
+</Maths>

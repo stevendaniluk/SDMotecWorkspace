@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<Maths Locale="English_United States.1252" DefaultLocale="C" Id="Tire Loading">
+ <MathConstants>
+  <MathConstant Name="Front Loaded Brake Min" Value="10" Unit="%"/>
+  <MathConstant Name="Lateral Loaded Min G" Value="0.4" Unit="G"/>
+  <MathConstant Name="Rear Loaded Throttle Min" Value="50" Unit=""/>
+ </MathConstants>
+ <MathItems>
+  <MathExpression Id="Front End Loaded" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Brake' [%] &gt; 'Front Loaded Brake Min' [%]" SampleRate="0" Unit=""/>
+  <MathExpression Id="Rear End Loaded" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Throttle' [%] &gt; 'Rear Loaded Throttle Min' []" SampleRate="0" Unit=""/>
+  <MathExpression Id="Left Side Loaded" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="'G Lat' [G] &gt; 'Lateral Loaded Min G' [G]" SampleRate="0" Unit=""/>
+  <MathExpression Id="Right Side Loaded" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'G Lat' [G] &lt; -'Lateral Loaded Min G' [G]" SampleRate="0" Unit=""/>
+  <MathExpression Id="Tire Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="integrate('Unit Signal', 'Front End Loaded' ==1 OR 'Rear End Loaded' == 1 OR 'Left Side Loaded' == 1 OR 'Right Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Tire Loaded Time Per Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Loaded Time' [s] - stat_min('Tire Loaded Time' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="s"/>
+  <MathExpression Id="FL Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="integrate('Unit Signal', 'Front End Loaded' == 1  OR 'Left Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="FR Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="integrate('Unit Signal', 'Front End Loaded' == 1  OR 'Right Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="RL Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="integrate('Unit Signal', 'Rear End Loaded' == 1  OR 'Left Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="RR Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="integrate('Unit Signal', 'Rear End Loaded' == 1  OR 'Right Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="FL Loaded Time Per Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'FL Loaded Time' [s] - stat_min('FL Loaded Time' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="s"/>
+  <MathExpression Id="FR Loaded Time Per Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'FR Loaded Time' [s] - stat_min('FR Loaded Time' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="s"/>
+  <MathExpression Id="RL Loaded Time Per Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'RL Loaded Time' [s] - stat_min('RL Loaded Time' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="s"/>
+  <MathExpression Id="RR Loaded Time Per Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'RR Loaded Time' [s] - stat_min('RR Loaded Time' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="s"/>
+  <MathExpression Id="FL Loaded Percent Lap Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="stat_end('FL Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;)) / stat_end('Tire Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="FR Loaded Percent Lap Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="stat_end('FR Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;)) / stat_end('Tire Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="RL Loaded Percent Lap Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="stat_end('RL Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;)) / stat_end('Tire Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="RR Loaded Percent Lap Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="stat_end('RR Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;)) / stat_end('Tire Loaded Time Per Lap' [s], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="FL Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="stat_end('FL Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="FR Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="stat_end('FR Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="RL Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="stat_end('RL Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="RR Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="stat_end('RR Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="Front Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="integrate('Unit Signal', 'Front End Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Rear Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="integrate('Unit Signal', 'Rear End Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Left Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="integrate('Unit Signal', 'Left Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Right Loaded Time" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="integrate('Unit Signal', 'Right Side Loaded' == 1)" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Front Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="stat_end('Front Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="Rear Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="stat_end('Rear Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="Left Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="stat_end('Left Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="Right Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="stat_end('Right Loaded Time' [s]) / stat_end('Tire Loaded Time' [s])" SampleRate="0" Unit="ratio"/>
+ </MathItems>
+</Maths>

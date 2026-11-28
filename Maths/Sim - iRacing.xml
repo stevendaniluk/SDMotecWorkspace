@@ -64,7 +64,7 @@
   <MathExpression Id="Ride Height F" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="0.5 * smooth('Ride Height FL' [m] + 'Ride Height FR' [m], 0.2)" SampleRate="0" Unit="m"/>
   <MathExpression Id="Ride Height R" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="0.5 * smooth('Ride Height RL' [m] + 'Ride Height RR' [m], 0.2)
 " SampleRate="0" Unit="m"/>
-  <MathExpression Id="RPM" DisplayUnit="rpm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Engine RPM' [rpm]" SampleRate="0" Unit="rpm"/>
+  <MathExpression Id="Engine RPM" DisplayUnit="rpm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Engine RPM' [rpm]" SampleRate="0" Unit="rpm"/>
   <MathExpression Id="Speed" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Speed' [km/h]" SampleRate="0" Unit="km/h"/>
   <MathExpression Comment="+ve turns right" Id="Steer Angle" DisplayUnit="rad" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="-'SteeringWheelAngle' [rad]" SampleRate="0" Unit="rad"/>
   <MathExpression Id="TC" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="0" SampleRate="0" Unit=""/>

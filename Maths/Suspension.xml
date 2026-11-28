@@ -16,7 +16,7 @@
   <MathExpression Id="Pitch Rate Susp" DisplayUnit="deg/s" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="derivative(smooth('Pitch Susp' [rad], 0.5))" SampleRate="0" Unit="rad/s"/>
   <MathExpression Id="Pitch" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="atan2('Ride Height F' [mm] - 'Ride Height R' [mm], 'Wheelbase' [mm])" SampleRate="0" Unit="rad"/>
   <MathExpression Id="Pitch Braking" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="choose('Is Braking', 'Pitch' [deg], invalid())" SampleRate="0" Unit="deg"/>
-  <MathExpression Id="Pitch WOT" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="choose('isWOT', 'Pitch' [deg], invalid())" SampleRate="0" Unit="deg"/>
-  <MathExpression Id="Pitch Mid Throttle" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="choose('isMidThrottle', 'Pitch' [deg], invalid())" SampleRate="0" Unit="deg"/>
+  <MathExpression Id="Pitch WOT" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="choose('Is Full Throttle', 'Pitch' [deg], invalid())" SampleRate="0" Unit="deg"/>
+  <MathExpression Id="Pitch Mid Throttle" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="choose('Is Mid Throttle', 'Pitch' [deg], invalid())" SampleRate="0" Unit="deg"/>
  </MathItems>
 </Maths>
