@@ -20,7 +20,5 @@
   <MathExpression Id="Tire Pressure Gain FR" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="stat_max('Tire Pressure FR' [psi]) - stat_min('Tire Pressure FR' [psi])" SampleRate="0" Unit="psi"/>
   <MathExpression Id="Tire Pressure Gain RL" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="stat_max('Tire Pressure RL' [psi]) - stat_min('Tire Pressure RL' [psi])" SampleRate="0" Unit="psi"/>
   <MathExpression Id="Tire Pressure Gain RR" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="stat_max('Tire Pressure RR' [psi]) - stat_min('Tire Pressure RR' [psi])" SampleRate="0" Unit="psi"/>
-  <MathExpression Id="Tire Pressure L/R Diff F" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Pressure Lap Avg FL' [psi] - 'Tire Pressure Lap Avg FR' [psi]" SampleRate="0" Unit="psi"/>
-  <MathExpression Id="Tire Pressure L/R Diff R" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Tire Pressure Lap Avg RL' [psi] - 'Tire Pressure Lap Avg RR' [psi]" SampleRate="0" Unit="psi"/>
  </MathItems>
 </Maths>

@@ -1,101 +1,6 @@
 <?xml version="1.0"?>
 <Workbook Locale="English_United States.1252" DefaultLocale="C" Version="200" Name="Tires" Profile="Circuit" Active="Worksheets">
- <Worksheets Version="100" Name="Worksheets" PosPC="0,0,1000,1000" Active="Temp Detailed">
-  <Worksheet Version="200" Name="Temp Summary" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,1000,652" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 4">
-      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="217"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Speed">
-        <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 4" ScaleMode="2" ScaleMin="-4" ScaleMax="4">
-       <Edges Mode="0" TopEdge="217" BottomEdge="454"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="G Combined">
-        <Trace Id="G Lat" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-        <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-        <Trace Id="G Combined" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 5" ScaleMode="1" ScaleMin="40" ScaleMax="120">
-       <Edges Mode="0" TopEdge="454" BottomEdge="745"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Avg RR">
-        <Trace Id="Tire Temp Avg FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Avg FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Avg RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Avg RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 7" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="745" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Diff R">
-        <Trace Id="Tire Temp Diff F" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Diff R" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-     </Graphs>
-     <Cursor Version="1" Style="1" Snap="1"/>
-    </MoTeC.TimeDistance>
-    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="0,652,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 2">
-      <Graph Name="Group 1" ScaleMode="1" ScaleMin="35" ScaleMax="65">
-       <Edges Mode="0" TopEdge="0" BottomEdge="268"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Bias Lap Avg">
-        <Trace Id="Tire Temp Bias Lap Avg" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="268" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Lap Avg RR">
-        <Trace Id="Tire Temp Lap Avg FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Lap Avg FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Lap Avg RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Lap Avg RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-     </Graphs>
-     <Cursor Version="1" Style="1" Snap="1"/>
-    </MoTeC.Outing>
-   </Controls>
-  </Worksheet>
+ <Worksheets Version="100" Name="Worksheets" PosPC="0,0,1000,1000" Active="Pressure">
   <Worksheet Version="200" Name="Pressure" LinkTo="Laps" LockByGPSTime="0">
    <Controls Active="Time/Distance Graph">
     <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,498,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
@@ -146,8 +51,8 @@
     </MoTeC.TimeDistance>
     <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="498,160,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
      <Graphs ActivateChild="Group 1">
-      <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="520"/>
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="1000"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -161,19 +66,6 @@
         <Trace Id="Tire Pressure Lap Avg RR" DisplayUnit="psi" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="520" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Pressure L/R Diff R">
-        <Trace Id="Tire Pressure L/R Diff F" DisplayUnit="psi" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Pressure L/R Diff R" DisplayUnit="psi" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
      </Graphs>
      <Cursor Version="1" Style="1" Snap="1"/>
     </MoTeC.Outing>
@@ -184,6 +76,560 @@
      <GaugeData Id="Tire Pressure Gain RR" DisplayUnit="psi" DisplayDPS="2" Visible="1"/>
      <ColorBandGroup/>
     </MoTeC.List>
+   </Controls>
+  </Worksheet>
+  <Worksheet Version="200" Name="Surface Temp" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Time/Distance Graph">
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,1000,336" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="437"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Speed">
+        <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="100">
+       <Edges Mode="0" TopEdge="437" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="G Long">
+        <Trace Id="G Combined" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+        <Trace Id="G Lat" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+        <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph (2)" PosPC="330,336,661,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="20" ScaleMax="200">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Outer FR">
+        <Trace Id="Tire Surface Temp Inner FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="20" ScaleMax="200">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Outer RR">
+        <Trace Id="Tire Surface Temp Inner RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph (1)" PosPC="0,336,330,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 1">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="20" ScaleMax="200">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Outer FL">
+        <Trace Id="Tire Surface Temp Inner FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="20" ScaleMax="200">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Outer RL">
+        <Trace Id="Tire Surface Temp Inner RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="661,336,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 3">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="333"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Lap Avg RR">
+        <Trace Id="Tire Surface Temp Lap Avg FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Avg FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Avg RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Avg RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="333" BottomEdge="666"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Lap Max RR">
+        <Trace Id="Tire Surface Temp Lap Max FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Max FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Max RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Max RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="666" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Lap Min FL">
+        <Trace Id="Tire Surface Temp Lap Min FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Min FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Min RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Lap Min RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.Outing>
+   </Controls>
+  </Worksheet>
+  <Worksheet Version="200" Name="Surface Temp Bands" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Color Time/Distance Graph">
+    <MoTeC.Color Version="100" Name="Color Time/Distance Graph" Caption="Tire Temp (1=Inside, 16=Outside)" PosPC="0,0,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1" ShowLaneLines="0">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="249"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Band FL 16">
+        <Trace Id="Tire Surface Temp Band FL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="249" BottomEdge="499"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Band FR 1">
+        <Trace Id="Tire Surface Temp Band FR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band FR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 3" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="499" BottomEdge="750"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Band RL 1">
+        <Trace Id="Tire Surface Temp Band RL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 4" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="750" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Surface Temp Band RR 1">
+        <Trace Id="Tire Surface Temp Band RR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Band RR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="2" BandChanColor="0,0,0" AxisChanColor="0,0,0" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="0" DataMin="50" DataMax="250" BandWidth="10" BandCount="20">
+      <ColorBand Flags="2" Min="50" Max="50" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="50" Max="60" Color="64,102,255" Visible="1"/>
+      <ColorBand Flags="7" Min="60" Max="70" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="70" Max="80" Color="64,174,255" Visible="1"/>
+      <ColorBand Flags="7" Min="80" Max="90" Color="64,207,255" Visible="1"/>
+      <ColorBand Flags="7" Min="90" Max="100" Color="64,245,255" Visible="1"/>
+      <ColorBand Flags="7" Min="100" Max="110" Color="64,255,226" Visible="1"/>
+      <ColorBand Flags="7" Min="110" Max="120" Color="64,255,193" Visible="1"/>
+      <ColorBand Flags="7" Min="120" Max="130" Color="64,255,155" Visible="1"/>
+      <ColorBand Flags="7" Min="130" Max="140" Color="64,255,117" Visible="1"/>
+      <ColorBand Flags="7" Min="140" Max="150" Color="64,255,83" Visible="1"/>
+      <ColorBand Flags="7" Min="150" Max="160" Color="83,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="160" Max="170" Color="117,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="170" Max="180" Color="155,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="180" Max="190" Color="193,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="190" Max="200" Color="226,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="200" Max="210" Color="255,245,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210" Max="220" Color="255,207,64" Visible="1"/>
+      <ColorBand Flags="7" Min="220" Max="230" Color="255,174,64" Visible="1"/>
+      <ColorBand Flags="7" Min="230" Max="240" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="15" Min="240" Max="250" Color="255,102,64" Visible="1"/>
+      <ColorBand Flags="1" Min="250" Max="250" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Color>
+   </Controls>
+  </Worksheet>
+  <Worksheet Version="200" Name="Carcass Temp" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Time/Distance Graph (2)">
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph (2)" PosPC="330,336,661,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="20" ScaleMax="120">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Outer FR">
+        <Trace Id="Tire Carcass Temp Inner FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Middle FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Outer FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="20" ScaleMax="120">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Outer RR">
+        <Trace Id="Tire Carcass Temp Inner RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Middle RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Outer RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph (1)" PosPC="0,336,330,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 1">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="20" ScaleMax="120">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Outer FL">
+        <Trace Id="Tire Carcass Temp Inner FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Middle FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Outer FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="20" ScaleMax="120">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Outer RL">
+        <Trace Id="Tire Carcass Temp Inner RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Middle RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Outer RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,1000,336" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="437"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Speed">
+        <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="100">
+       <Edges Mode="0" TopEdge="437" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="G Long">
+        <Trace Id="G Combined" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+        <Trace Id="G Lat" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+        <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="661,336,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 1">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Lap Avg RR">
+        <Trace Id="Tire Carcass Temp Lap Avg FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Lap Avg FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Lap Avg RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Lap Avg RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.Outing>
+   </Controls>
+  </Worksheet>
+  <Worksheet Version="200" Name="Carcass Temp Bands" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Color Time/Distance Graph">
+    <MoTeC.Color Version="100" Name="Color Time/Distance Graph" Caption="Tire Temp (1=Inside, 16=Outside)" PosPC="0,0,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1" ShowLaneLines="0">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="249"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Band FL 16">
+        <Trace Id="Tire Carcass Temp Band FL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="249" BottomEdge="499"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Band FR 1">
+        <Trace Id="Tire Carcass Temp Band FR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band FR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 3" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="499" BottomEdge="750"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Band RL 1">
+        <Trace Id="Tire Carcass Temp Band RL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 4" ScaleMode="1" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="750" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Carcass Temp Band RR 1">
+        <Trace Id="Tire Carcass Temp Band RR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Carcass Temp Band RR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="2" BandChanColor="0,0,0" AxisChanColor="0,0,0" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="0" DataMin="40" DataMax="140" BandWidth="5" BandCount="20">
+      <ColorBand Flags="2" Min="40" Max="40" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="40" Max="45" Color="64,102,255" Visible="1"/>
+      <ColorBand Flags="7" Min="45" Max="50" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="50" Max="55" Color="64,174,255" Visible="1"/>
+      <ColorBand Flags="7" Min="55" Max="60" Color="64,207,255" Visible="1"/>
+      <ColorBand Flags="7" Min="60" Max="65" Color="64,245,255" Visible="1"/>
+      <ColorBand Flags="7" Min="65" Max="70" Color="64,255,226" Visible="1"/>
+      <ColorBand Flags="7" Min="70" Max="75" Color="64,255,193" Visible="1"/>
+      <ColorBand Flags="7" Min="75" Max="80" Color="64,255,155" Visible="1"/>
+      <ColorBand Flags="7" Min="80" Max="85" Color="64,255,117" Visible="1"/>
+      <ColorBand Flags="7" Min="85" Max="90" Color="64,255,83" Visible="1"/>
+      <ColorBand Flags="7" Min="90" Max="95" Color="83,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="95" Max="100" Color="117,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="100" Max="105" Color="155,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="105" Max="110" Color="193,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="110" Max="115" Color="226,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="115" Max="120" Color="255,245,64" Visible="1"/>
+      <ColorBand Flags="7" Min="120" Max="125" Color="255,207,64" Visible="1"/>
+      <ColorBand Flags="7" Min="125" Max="130" Color="255,174,64" Visible="1"/>
+      <ColorBand Flags="7" Min="130" Max="135" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="15" Min="135" Max="140" Color="255,102,64" Visible="1"/>
+      <ColorBand Flags="1" Min="140" Max="140" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Color>
    </Controls>
   </Worksheet>
   <Worksheet Version="200" Name="Loaded Time" LinkTo="Laps" DataDomain="1" LockByGPSTime="0">
@@ -250,257 +696,6 @@
      <GaugeData Id="Right Loaded Percent Session Avg" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
      <ColorBandGroup/>
     </MoTeC.List>
-   </Controls>
-  </Worksheet>
-  <Worksheet Version="200" Name="Temp Detailed" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 6">
-      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="182"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Speed">
-        <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="100">
-       <Edges Mode="0" TopEdge="182" BottomEdge="262"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Brake">
-        <Trace Id="Brake" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="262" BottomEdge="402"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="G Long">
-        <Trace Id="G Lat" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-        <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 5" ScaleMode="2" ScaleMin="40" ScaleMax="120">
-       <Edges Mode="0" TopEdge="402" BottomEdge="551"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Outside FL">
-        <Trace Id="Tire Temp Center FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Inside FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Outside FL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 6" ScaleMode="2" ScaleMin="40" ScaleMax="120">
-       <Edges Mode="0" TopEdge="551" BottomEdge="700"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Outside FR">
-        <Trace Id="Tire Temp Center FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Inside FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Outside FR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="700" BottomEdge="849"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Outside RL">
-        <Trace Id="Tire Temp Center RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Inside RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Outside RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 7" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="849" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp Outside RR">
-        <Trace Id="Tire Temp Center RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Inside RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp Outside RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-     </Graphs>
-     <Cursor Version="1" Style="1" Snap="1"/>
-    </MoTeC.TimeDistance>
-   </Controls>
-  </Worksheet>
-  <Worksheet Version="200" Name="Temp Bands" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Color Time/Distance Graph">
-    <MoTeC.Color Version="100" Name="Color Time/Distance Graph" Caption="Tire Temp (1=Inside, 16=Outside)" PosPC="0,0,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1" ShowLaneLines="0">
-     <Graphs ActivateChild="Group 4">
-      <Graph Name="Group 1" ScaleMode="1" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="249"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp FL 16">
-        <Trace Id="Tire Temp FL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="249" BottomEdge="499"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp FR 16">
-        <Trace Id="Tire Temp FR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp FR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 3" ScaleMode="1" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="499" BottomEdge="750"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp RL 16">
-        <Trace Id="Tire Temp RL 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RL 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 4" ScaleMode="1" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="750" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="0,0,0"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Tire Temp RR 16">
-        <Trace Id="Tire Temp RR 1" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 2" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 3" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 4" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 5" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 6" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 7" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 8" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 9" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 10" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 11" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 12" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 13" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 14" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 15" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Tire Temp RR 16" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-     </Graphs>
-     <Cursor Version="1" Style="1" Snap="1"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="2" BandChanColor="0,0,0" AxisChanColor="0,0,0" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="40" DataMax="140" BandWidth="5" BandCount="20">
-      <ColorBand Flags="2" Min="40" Max="40" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="40" Max="45" Color="64,102,255" Visible="1"/>
-      <ColorBand Flags="7" Min="45" Max="50" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50" Max="55" Color="64,174,255" Visible="1"/>
-      <ColorBand Flags="7" Min="55" Max="60" Color="64,207,255" Visible="1"/>
-      <ColorBand Flags="7" Min="60" Max="65" Color="64,245,255" Visible="1"/>
-      <ColorBand Flags="7" Min="65" Max="70" Color="64,255,226" Visible="1"/>
-      <ColorBand Flags="7" Min="70" Max="75" Color="64,255,193" Visible="1"/>
-      <ColorBand Flags="7" Min="75" Max="80" Color="64,255,155" Visible="1"/>
-      <ColorBand Flags="7" Min="80" Max="85" Color="64,255,117" Visible="1"/>
-      <ColorBand Flags="7" Min="85" Max="90" Color="64,255,83" Visible="1"/>
-      <ColorBand Flags="7" Min="90" Max="95" Color="83,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="95" Max="100" Color="117,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="100" Max="105" Color="155,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="105" Max="110" Color="193,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="110" Max="115" Color="226,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="115" Max="120" Color="255,245,64" Visible="1"/>
-      <ColorBand Flags="7" Min="120" Max="125" Color="255,207,64" Visible="1"/>
-      <ColorBand Flags="7" Min="125" Max="130" Color="255,174,64" Visible="1"/>
-      <ColorBand Flags="7" Min="130" Max="135" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="15" Min="135" Max="140" Color="255,102,64" Visible="1"/>
-      <ColorBand Flags="1" Min="140" Max="140" Color="255,64,64" Visible="1"/>
-     </EvenWidthBandAxis>
-    </MoTeC.Color>
-   </Controls>
-  </Worksheet>
-  <Worksheet Version="200" Name="Dev" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs/>
-     <Cursor Version="1" Style="1" Snap="1"/>
-    </MoTeC.TimeDistance>
    </Controls>
   </Worksheet>
  </Worksheets>

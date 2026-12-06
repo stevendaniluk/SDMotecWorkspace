@@ -3,12 +3,15 @@
  <MathConstants>
   <MathConstant Name="Brake Engage Threshold" Value="0" Unit="%" Comment="When brake is greater than this value it is considered engaged"/>
   <MathConstant Name="G Threshold Cornering" Value="0.5" Unit="G" Comment="When lateral acceleration is greater than this value the vehicle is considered to be cornering."/>
-  <MathConstant Name="GNSS Time Delay" Value="0.0" Unit="s" Comment="The duration which GNSS/GPS lags behind other signals, typically &lt;0.3 seconds."/>
   <MathConstant Name="Mass" Value="1000" Unit="kg"/>
   <MathConstant Name="Motion Ratio Front" Value="1.0" Unit="ratio" Comment="Suspension Travel / Wheel Travel"/>
   <MathConstant Name="Motion Ratio Mono Front" Value="1.0" Unit="ratio" Comment="Suspension Travel / Wheel Travel"/>
   <MathConstant Name="Motion Ratio Mono Rear" Value="1.0" Unit="ratio" Comment="Suspension Travel / Wheel Travel"/>
   <MathConstant Name="Motion Ratio Rear" Value="1.0" Unit="ratio" Comment="Suspension Travel / Wheel Travel"/>
+  <MathConstant Name="Static Damper Position FL" Value="0" Unit="mm"/>
+  <MathConstant Name="Static Damper Position FR" Value="0" Unit="mm"/>
+  <MathConstant Name="Static Damper Position RL" Value="0" Unit="mm"/>
+  <MathConstant Name="Static Damper Position RR" Value="0" Unit="mm"/>
   <MathConstant Name="Steer Ratio" Value="10" Unit="ratio"/>
   <MathConstant Name="Throttle Engaged Threshold" Value="0" Unit="%" Comment="When throttle is greaterthan this value it is considered engaged"/>
   <MathConstant Name="Throttle Full Threshold" Value="100" Unit="%" Comment="When throttle is equal to or greater than this value it is considered full throttle"/>
@@ -37,12 +40,12 @@
   <MathExpression Id="Bumpstop RL" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Bumpstop RL'" SampleRate="0" Unit=""/>
   <MathExpression Id="Bumpstop RR" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Bumpstop RR'" SampleRate="0" Unit=""/>
   <MathExpression Id="Clutch" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Clutch' [%]" SampleRate="0" Unit="%"/>
-  <MathExpression Id="Damper Pos FL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Damper Pos FL' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Damper Pos FR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Damper Pos FR' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Damper Pos RL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Damper Pos RL' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Damper Pos RR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Damper Pos RR' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Damper Pos FC" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Damper Pos FC' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Damper Pos RC" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Damper Pos RC' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos FL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Damper Pos FL' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos FR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Damper Pos FR' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos RL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Damper Pos RL' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos RR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Damper Pos RR' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos FC" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Damper Pos FC' [mm]" SampleRate="0" Unit="mm"/>
+  <MathExpression Comment="Increasing for compression" Id="Damper Pos RC" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Damper Pos RC' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Damper Pos Front Min" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Damper Pos Front Min' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Damper Pos Front Max" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Damper Pos Front Max' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Damper Pos Rear Min" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Damper Pos Rear Min' [mm]" SampleRate="0" Unit="mm"/>
@@ -55,6 +58,7 @@
   <MathExpression Id="Engine RPM" DisplayUnit="rpm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Engine RPM' [rpm]" SampleRate="0" Unit="rpm"/>
   <MathExpression Id="Engine Water Temp" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Engine Water Temp' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Fastest Lap" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="'Fastest Lap' [s]" SampleRate="0" Unit="s"/>
+  <MathExpression Id="Fuel Consumption" DisplayUnit="l/min" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'Fuel Consumption' [l/min]" SampleRate="0" Unit="l/s"/>
   <MathExpression Id="Fuel Level" DisplayUnit="l" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="'Fuel Level' [l]" SampleRate="0" Unit="l"/>
   <MathExpression Id="Fuel Pressure" DisplayUnit="psi" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Fuel Pressure' [psi]" SampleRate="0" Unit="psi"/>
   <MathExpression Id="Gear" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Gear'" SampleRate="0" Unit=""/>
@@ -68,7 +72,7 @@
   <MathExpression Id="HYS Battery" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'HYS Battery' [%]" SampleRate="0" Unit="%"/>
   <MathExpression Id="HYS Deploy Limit" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'HYS Deploy Limit' [%]" SampleRate="0" Unit="%"/>
   <MathExpression Id="HYS Battery Energy" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'HYS Battery Energy' [J]" SampleRate="0" Unit="J"/>
-  <MathExpression Id="HYS Deploy Energy" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'HYS Deploy Energy' [J]" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Deploy Energy Per Lap" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'HYS Deploy Energy Per Lap' [J]" SampleRate="0" Unit="J"/>
   <MathExpression Id="HYS Deploy Active" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'HYS Deploy Active'" SampleRate="0" Unit=""/>
   <MathExpression Id="Lap Delta" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Lap Delta' [s]" SampleRate="0" Unit="s"/>
   <MathExpression Id="Lap Time Predicted" DisplayUnit="s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Lap Time Predicted' [s]" SampleRate="0" Unit="s"/>
@@ -79,9 +83,9 @@
   <MathExpression Id="Ride Height FR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Ride Height FR' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Ride Height RL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Ride Height RL' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Ride Height RR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Ride Height RR' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Ride Height F" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Ride Height F' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Ride Height R" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="'Ride Height R' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Speed" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="time_shift('GNSS Speed' [km/h], -'GNSS Time Delay' [s])" SampleRate="0" Unit="km/h"/>
+  <MathExpression Id="Ride Height F" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="('Ride Height FL' [mm] + 'Ride Height FR' [mm]) / 2" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Ride Height R" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="('Ride Height RL' [mm] + 'Ride Height RR' [mm]) / 2" SampleRate="0" Unit="mm"/>
+  <MathExpression Id="Speed" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Speed' [km/h]" SampleRate="0" Unit="km/h"/>
   <MathExpression Comment="+ve turns right" Id="Steer Angle" DisplayUnit="deg" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Steer Angle' [deg]" SampleRate="0" Unit="deg"/>
   <MathExpression Id="TC" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'TC'" SampleRate="0" Unit=""/>
   <MathExpression Id="Temp Ambient" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Temp Ambient' [C]" SampleRate="0" Unit="C"/>
@@ -95,30 +99,30 @@
   <MathExpression Id="Tire Air Temp FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Air Temp FR' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Air Temp RL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Tire Air Temp RL' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Air Temp RR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Tire Air Temp RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Outer FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Carcass Temp Outer FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Middle FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Carcass Temp Middle FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Inner FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Carcass Temp Inner FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Outer FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Carcass Temp Outer FR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Outer FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Carcass Temp Outer FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Middle FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Carcass Temp Middle FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Inner FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Inner FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Outer FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Carcass Temp Outer FR' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Carcass Temp Middle FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Carcass Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Inner FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Carcass Temp Inner FR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Outer RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Outer RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Middle RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Inner FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Inner FR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Outer RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="4" Interpolate="1" Script="'Tire Carcass Temp Outer RL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Middle RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="2" Interpolate="1" Script="'Tire Carcass Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Carcass Temp Inner RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Inner RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Outer RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Carcass Temp Outer RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Middle RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Carcass Temp Middle RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Carcass Temp Inner RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Carcass Temp Inner RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Outer FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Outer FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Middle FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Middle FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Inner FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Inner FL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Outer FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Outer FR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Outer RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="4" Interpolate="1" Script="'Tire Carcass Temp Outer RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Middle RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="3" Interpolate="1" Script="'Tire Carcass Temp Middle RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Carcass Temp Inner RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="0" Interpolate="1" Script="'Tire Carcass Temp Inner RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Outer FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Surface Temp Outer FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Middle FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Middle FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Inner FL" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Inner FL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Outer FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Tire Surface Temp Outer FR' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Surface Temp Middle FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Inner FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Inner FR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Outer RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Outer RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Middle RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Inner FR" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Inner FR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Outer RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="4" Interpolate="1" Script="'Tire Surface Temp Outer RL' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Middle RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Middle RL' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Surface Temp Inner RL" DisplayUnit="C" DisplayDPS="0" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Inner RL' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Outer RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Outer RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Middle RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Middle RR' [C]" SampleRate="0" Unit="C"/>
-  <MathExpression Id="Tire Surface Temp Inner RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Inner RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Outer RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="4" Interpolate="1" Script="'Tire Surface Temp Outer RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Middle RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="2" Interpolate="1" Script="'Tire Surface Temp Middle RR' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Tire Surface Temp Inner RR" DisplayUnit="C" DisplayDPS="1" DisplayColorIndex="0" Interpolate="1" Script="'Tire Surface Temp Inner RR' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Carcass Temp Band FL 1" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Band FL 1' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Carcass Temp Band FL 2" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Band FL 2' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Carcass Temp Band FL 3" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Tire Surface Temp Band FL 3' [C]" SampleRate="0" Unit="C"/>
@@ -247,6 +251,7 @@
   <MathExpression Id="Tire Surface Temp Band RR 14" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Band FL 14' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Surface Temp Band RR 15" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Band FL 15' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Tire Surface Temp Band RR 16" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="'Tire Surface Temp Band FL 16' [C]" SampleRate="0" Unit="C"/>
+  <MathExpression Id="Transmission Temp" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'Transmission Temp' [C]" SampleRate="0" Unit="C"/>
   <MathExpression Id="Wheel Speed FL" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="'Wheel Speed FL' [m/s]" SampleRate="0" Unit="m/s"/>
   <MathExpression Id="Wheel Speed FR" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Wheel Speed FR' [m/s]" SampleRate="0" Unit="m/s"/>
   <MathExpression Id="Wheel Speed RL" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Wheel Speed RL' [m/s]" SampleRate="0" Unit="m/s"/>

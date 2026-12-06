@@ -1,20 +1,31 @@
 <?xml version="1.0"?>
 <Maths Locale="English_United States.1252" DefaultLocale="C" Id="__HYS">
+ <MathConstants>
+  <MathConstant Name="Hys Derivative Dt" Value="0.1" Unit="s"/>
+ </MathConstants>
  <MathItems>
-  <MathExpression Id="HYS Battery Lap End" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="3" Interpolate="1" Script="stat_end('HYS Battery' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Deploy Lap End" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="stat_end('HYS Deploy' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Power" DisplayUnit="kW" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="derivative('HYS Battery Energy' [J], 0.2)" SampleRate="0" Unit="W"/>
-  <MathExpression Id="HYS Battery Percent Rate" DisplayUnit="%/s" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="derivative('HYS Battery' [%], 0.2)" SampleRate="0" Unit="%/s"/>
-  <MathExpression Id="HYS Deploy Power" DisplayUnit="kW" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="choose('HYS Power' [kW] &lt; 0, -'HYS Power' [kW], 0)" SampleRate="0" Unit="kW"/>
-  <MathExpression Id="HYS Deploy Rate Percent" DisplayUnit="%/s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="choose('HYS Battery Percent Rate' [%/s] &lt; 0, -'HYS Battery Percent Rate' [%/s], 0)" SampleRate="0" Unit="%/s"/>
-  <MathExpression Id="HYS Charge Power" DisplayUnit="kW" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="choose('HYS Power' [kW] &gt; 0, 'HYS Power' [kW], 0)" SampleRate="0" Unit="kW"/>
-  <MathExpression Id="HYS Charge Rate Percent" DisplayUnit="%/s" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="choose('HYS Battery Percent Rate' [%/s] &gt; 0, 'HYS Battery Percent Rate' [%/s], 0)" SampleRate="0" Unit="%/s"/>
-  <MathExpression Id="HYS Charge Braking Efficiency" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="choose('Braking Power' [kW] &gt; 100, 'HYS Charge Power' [kW] / 'Braking Power' [kW], 0)" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Charge Energy Per Zone" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="integrate('HYS Charge Power' [W], 'Is Braking', range_change(&quot;Outings:Laps:Track Sections:Default:Straights&quot;))" SampleRate="0" Unit="J"/>
-  <MathExpression Id="HYS Charge Percent Per Zone" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="integrate('HYS Charge Rate Percent' [%/s], 'Is Braking', range_change(&quot;Outings:Laps:Track Sections:Default:Straights&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Charge Percent Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="integrate('HYS Charge Rate Percent' [%/s], 1,  range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Charge Percent Per Lap Total" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="stat_end('HYS Charge Percent Per Lap' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Deploy Percent Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="integrate('HYS Deploy Rate Percent' [%/s], 1,  range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
-  <MathExpression Id="HYS Deploy Percent Per Lap Total" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="stat_end('HYS Deploy Percent Per Lap' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
+  <MathExpression Id="HYS Deploy Active" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'HYS Deploy Power' [kW] &gt; 0" SampleRate="0" Unit=""/>
+  <MathExpression Id="HYS Battery Capacity" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'HYS Battery Capacity Regression.A' * 100" SampleRate="0" Unit="MJ"/>
+  <MathRegression Name="HYS Battery Capacity Regression" X="HYS Battery" Y="HYS Battery Energy" Type="0" Order="2" Range="1" RangeGroupName="Outings:Laps" ZeroIntercept="1">
+   <Outputs>
+    <Output Enabled="0" Degree="0" Suffix="B"/>
+    <Output Enabled="1" Degree="1" Suffix="A"/>
+    <Output Enabled="0" Degree="-1" Suffix="R2"/>
+   </Outputs>
+  </MathRegression>
+  <MathExpression Id="HYS Battery Lap Start" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="4" Interpolate="0" Script="stat_start('HYS Battery' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
+  <MathExpression Id="HYS Battery Lap End" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="5" Interpolate="0" Script="stat_end('HYS Battery' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
+  <MathExpression Id="HYS Battery Delta Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="6" Interpolate="0" Script="'HYS Battery Lap End' [%] - 'HYS Battery Lap Start' [%]" SampleRate="0" Unit="%"/>
+  <MathExpression Id="HYS Battery Energy Lap Start" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="4" Interpolate="0" Script="stat_start('HYS Battery Energy' [J], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Battery Energy Lap End" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="5" Interpolate="0" Script="stat_end('HYS Battery Energy' [J], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Battery Energy Delta Per Lap" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="6" Interpolate="0" Script="'HYS Battery Energy Lap End' [J] - 'HYS Battery Energy Lap Start' [J]" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Charge Percent Rate" DisplayUnit="%/s" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'HYS Charge Power' [W] / 'HYS Battery Capacity' [J]" SampleRate="0" Unit="ratio/s"/>
+  <MathExpression Id="HYS Charge Energy Per Lap" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="2" Interpolate="0" Script="stat_end(integrate('HYS Charge Power' [W], 1, range_change(&quot;Outings:Laps&quot;)), 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Charge Percent Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'HYS Charge Energy Per Lap' [MJ] / 'HYS Battery Capacity' [MJ]" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="HYS Deploy Percent Rate" DisplayUnit="%/s" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'HYS Deploy Power' [W] / 'HYS Battery Capacity' [J]" SampleRate="0" Unit="ratio/s"/>
+  <MathExpression Id="HYS Deploy Energy Per Lap" DisplayUnit="MJ" DisplayDPS="2" DisplayColorIndex="0" Interpolate="0" Script="stat_end(integrate('HYS Deploy Power' [W], 1, range_change(&quot;Outings:Laps&quot;)), 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="J"/>
+  <MathExpression Id="HYS Deploy Percent Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'HYS Deploy Energy Per Lap' [MJ] / 'HYS Battery Capacity' [MJ]" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="HYS Charge Braking Efficiency" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="choose('Braking Power' [kW] &gt; 0.05 * stat_max('Braking Power' [kW]), 'HYS Charge Power' [kW] / 'Braking Power' [kW], invalid())" SampleRate="0" Unit="%"/>
+  <MathExpression Id="HYS Charge Braking Efficiency Per Lap" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="6" Interpolate="1" Script="stat_mean('HYS Charge Braking Efficiency' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
  </MathItems>
 </Maths>

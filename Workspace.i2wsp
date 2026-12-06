@@ -1,17 +1,17 @@
 <?xml version="1.0"?>
-<Analysis Locale="English_United States.1252" DefaultLocale="C" Version="103" ShowOverlays="1" ExcludeUntrusted="1" IncludeOverlays="0" GraphTimeFormat="4" RemoveOnChanDblClick="1" ProfileId="Circuit" SetupSheetPasswdReqd="0" LapTimeDisplayFormat="0" LapTimeDisplayUnit="mph" LapNameInOut="1" AutoLapNumber="0" LapTrustPC="0" Splitter.PC="7423">
+<Analysis Locale="English_United States.1252" DefaultLocale="C" Version="103" ShowOverlays="1" ExcludeUntrusted="1" IncludeOverlays="0" GraphTimeFormat="4" RemoveOnChanDblClick="1" ProfileId="Circuit" SetupSheetPasswdReqd="0" LapTimeDisplayFormat="0" LapTimeDisplayUnit="mph" LapNameInOut="1" AutoLapNumber="0" LapTrustPC="3" Splitter.PC="7423">
  <Resources/>
  <LatGTrackGen LateralGChannel="G Lat" InverseLateralG="1"/>
  <DataSelect SelectFastestOnLoad="1" DefaultShowDisabled="0" MainColorSource="0">
-  <Explore HRef="Z:\car_logs\Exige\2024_05_26_Sonoma"/>
+  <Explore HRef="Y:\Sim Racing\iRacing\porsche_963"/>
   <DataSources>
-   <LoggedDataSource Name="Z:\car_logs\Exige\2024_05_26_Sonoma\20240610-1320100.ld"/>
+   <LoggedDataSource Name="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld"/>
   </DataSources>
   <View Name="Laps" Color="128,240,0" View="Laps">
-   <Main Range.Id="Z:\car_logs\Exige\2024_05_26_Sonoma\20240610-1320100.ld::::Lap 2"/>
+   <Main Range.Id="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld::::Lap 4"/>
   </View>
   <View Name="Outings" Color="240,128,0" View="Outings">
-   <Main Range.Id="Z:\car_logs\Exige\2024_05_26_Sonoma\20240610-1320100.ld::::4:15:40 PM,  "/>
+   <Main Range.Id="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld::::11:14:55 PM, baseline.sto "/>
   </View>
  </DataSelect>
  <ChannelsWindow/>
@@ -39,7 +39,7 @@
    </SizeScheme>
   </TrackMapWindow>
  </MoTeC.TrackPos>
- <ValuesWindow SplitterPos="7739" ViewMode="1">
+ <ValuesWindow SplitterPos="7739" ViewMode="0">
   <MoTeC.TrackPos Version="100" Name="ValuesWindowTrack.1" PosPC="0,0,300,300" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="" ShowDataLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="0" LinkCursor="1" UseLocalColors="0">
    <ComponentColorScheme>
     <Entry Name="CptDataBackground">
@@ -75,8 +75,8 @@
   <Workbook XRef="Workbooks\Traction.i2wkb" Name="Traction"/>
   <Workbook XRef="Workbooks\Suspension.i2wkb" Name="Suspension"/>
   <Workbook XRef="Workbooks\Tires.i2wkb" Name="Tires"/>
-  <Workbook XRef="Workbooks\Brakes.i2wkb" Name="Brakes"/>
   <Workbook XRef="Workbooks\Drivetrain.i2wkb" Name="Drivetrain"/>
+  <Workbook XRef="Workbooks\Calibration.i2wkb" Name="Calibration"/>
   <Workbook XRef="Workbooks\Notes.i2wkb" Name="Notes"/>
  </Workbooks>
  <DockWindows>

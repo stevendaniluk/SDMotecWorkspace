@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <Workbook Locale="English_United States.1252" DefaultLocale="C" Version="200" Name="Traction" Profile="Circuit" Active="Worksheets">
- <Worksheets Version="100" Name="Worksheets" PosPC="0,0,1000,1000" Active="Slip Angle">
-  <Worksheet Version="200" Name="US-OS" LinkTo="Laps" DataDomain="1" LockByGPSTime="0">
-   <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,680,653" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 1">
+ <Worksheets Version="100" Name="Worksheets" PosPC="0,0,1000,1000" Active="US/OS Trends">
+  <Worksheet Version="200" Name="US/OS Trends" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Time/Distance Graph (1)">
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph (1)" PosPC="0,0,590,500" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 4">
       <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="146"/>
+       <Edges Mode="0" TopEdge="0" BottomEdge="243"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -17,59 +17,34 @@
         <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="100">
-       <Edges Mode="0" TopEdge="146" BottomEdge="231"/>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="243" BottomEdge="495"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Brake">
-        <Trace Id="Throttle" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Brake" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 4" ScaleMode="2" ScaleMin="-5" ScaleMax="5">
-       <Edges Mode="0" TopEdge="231" BottomEdge="444"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="G Long">
+       <Traces ActiveTrace="G Lat">
         <Trace Id="G Lat" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
         <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 6" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="444" BottomEdge="611"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Gyro Yaw Rate">
-        <Trace Id="Gyro Yaw Rate" DisplayUnit="deg/s" DisplayDPS="2" Visible="1"/>
+        <Trace Id="G Combined" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
       <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="611" BottomEdge="815"/>
+       <Edges Mode="0" TopEdge="495" BottomEdge="743"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Wheel Angle Dynamics">
-        <Trace Id="Wheel Angle" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Wheel Angle Dynamics" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
+       <Traces ActiveTrace="Steer Angle">
+        <Trace Id="Steer Angle" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 5" ScaleMode="1" ScaleMin="-5" ScaleMax="5">
-       <Edges Mode="0" TopEdge="815" BottomEdge="1000"/>
+      <Graph Name="Group 4" ScaleMode="1" ScaleMin="-5" ScaleMax="5">
+       <Edges Mode="0" TopEdge="743" BottomEdge="1000"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -83,90 +58,73 @@
      </Graphs>
      <Cursor Version="1" Style="1" Snap="1"/>
     </MoTeC.TimeDistance>
-    <MoTeC.Scatter Version="100" Name="Scatter" PosPC="680,500,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" XChannel="Speed" ZChannel="G Lat Unsigned" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+    <MoTeC.Scatter Version="100" Name="Scatter" Caption="Oversteer vs. Speed" PosPC="590,500,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Cornering" XChannel="Speed" ZChannel="G Lat Unsigned" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="2" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
      <Trace YChannel="Oversteer Angle" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="64,255,64" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="0" DataMax="1.76466" BandWidth="0.176466" BandCount="10">
-      <ColorBand Flags="2" Min="0" Max="0" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="0" Max="0.176466" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="0.176466" Max="0.352932" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="0.352932" Max="0.529398" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="0.529398" Max="0.705864" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="0.705864" Max="0.88233" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="0.88233" Max="1.0588" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="1.0588" Max="1.23526" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="1.23526" Max="1.41173" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="1.41173" Max="1.58819" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="1.58819" Max="1.76466" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="1.76466" Max="1.76466" Color="255,64,64" Visible="1"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="64,255,64" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="9.7e-06" DataMax="4.38619" BandWidth="0.438618" BandCount="10">
+      <ColorBand Flags="2" Min="9.7e-06" Max="9.7e-06" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="9.7e-06" Max="0.438627" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="0.438627" Max="0.877245" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="0.877245" Max="1.31586" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="1.31586" Max="1.75448" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="1.75448" Max="2.1931" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="2.1931" Max="2.63172" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="2.63172" Max="3.07033" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="3.07033" Max="3.50895" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="3.50895" Max="3.94757" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="3.94757" Max="4.38619" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="4.38619" Max="4.38619" Color="255,64,64" Visible="1"/>
      </EvenWidthBandAxis>
     </MoTeC.Scatter>
-    <MoTeC.Scatter Version="100" Name="Scatter (1)" Caption="G-G Diagram" PosPC="680,0,1000,500" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" XChannel="G Lat" ZChannel="Speed" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Long" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="184.2" BandWidth="13.33" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.23" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.23" Max="77.56" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.56" Max="90.89" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.89" Max="104.22" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="104.22" Max="117.55" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="117.55" Max="130.88" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="130.88" Max="144.21" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="144.21" Max="157.54" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="157.54" Max="170.87" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="170.87" Max="184.2" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="184.2" Max="184.2" Color="255,64,64" Visible="1"/>
+    <MoTeC.Scatter Version="100" Name="Scatter (2)" Caption="Oversteer vs. Lateral Acceleration" PosPC="590,0,1000,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Cornering" XChannel="G Lat Unsigned" ZChannel="Speed" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="2" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="Oversteer Angle" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
      </EvenWidthBandAxis>
     </MoTeC.Scatter>
-    <MoTeC.RainbowTrack Version="100" Name="Rainbow Track" PosPC="434,653,680,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1">
-     <TrackMapWindow>
-      <SizeScheme>
-       <SizeSchemeEntry Name="Cursor" INTValue="10"/>
-       <SizeSchemeEntry Name="Detail" INTValue="2"/>
-       <SizeSchemeEntry Name="Material" INTValue="6"/>
-      </SizeScheme>
-     </TrackMapWindow>
-     <ContourChannel ID="Oversteer Angle" Enabled="1" ScaleMode="1" UnitsMode="0">
-      <EvenWidthBandAxis PaletteMode="1" GradientMode="2" BandChanColor="255,160,32" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="-5" DataMax="5" BandWidth="1" BandCount="10">
-       <ColorBand Flags="2" Min="-5" Max="-5" Color="64,64,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-5" Max="-4" Color="64,136,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-4" Max="-3" Color="64,203,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-3" Max="-2" Color="64,255,236" Visible="1"/>
-       <ColorBand Flags="7" Min="-2" Max="-1" Color="64,255,169" Visible="1"/>
-       <ColorBand Flags="7" Min="-1" Max="0" Color="64,255,98" Visible="1"/>
-       <ColorBand Flags="7" Min="0" Max="1" Color="98,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="1" Max="2" Color="169,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="2" Max="3" Color="236,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="3" Max="4" Color="255,203,64" Visible="1"/>
-       <ColorBand Flags="15" Min="4" Max="5" Color="255,136,64" Visible="1"/>
-       <ColorBand Flags="1" Min="5" Max="5" Color="255,64,64" Visible="1"/>
-      </EvenWidthBandAxis>
-     </ContourChannel>
-    </MoTeC.RainbowTrack>
-    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="0,653,434,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 1">
-      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="1000"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Oversteer Angle Lap Avg">
-        <Trace Id="Oversteer Angle Lap Avg" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-     </Graphs>
-     <Cursor Version="1" Style="1" Snap="1"/>
-    </MoTeC.Outing>
+    <MoTeC.ChannelReport RowMajor="0" TimeFormat="8" SplitterMode="2" SplitterPos="5000" ChartShowKey="1" ChartScaleMode="0" Version="100" Name="Channel Report" Caption="Channel Report - Laps" PosPC="0,500,589,890" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" TelemetryZoom="0">
+     <LapReportGen Version="4" FilterRanges="1" InclusiveSamples="0" DataExtent="1">
+      <ReportRange HeaderGroup="Events"/>
+      <ReportRange HeaderGroup="Vehicles"/>
+      <ReportRange HeaderGroup="Sessions"/>
+      <ReportRange HeaderGroup="Outings"/>
+      <ReportRange HeaderGroup="Outings:Laps"/>
+      <SummaryGenerator Name="rptsummary.min" Enabled="1" Color="185,220,255"/>
+      <SummaryGenerator Name="rptsummary.max" Enabled="1" Color="255,170,170"/>
+      <ChannelEntry ID="Oversteer Angle">
+       <Formula Name="rngmaths.float.avg"/>
+       <Formula Name="rngmaths.float.min"/>
+       <Formula Name="rngmaths.float.max"/>
+      </ChannelEntry>
+      <ChannelEntry ID="Oversteer Speed Gradient.A">
+       <Formula Name="rngmaths.float.avg"/>
+      </ChannelEntry>
+      <ChannelEntry ID="Oversteer Lat Accel Gradient.A">
+       <Formula Name="rngmaths.float.avg"/>
+      </ChannelEntry>
+     </LapReportGen>
+    </MoTeC.ChannelReport>
+    <MoTeC.Note Version="100" Name="Notes" PosPC="0,890,589,1000" ShowCaption="1" AutoCaption="0" ContentEncoding="z.base64" ShowEditTools="0">
+<![CDATA[eJxtUEsOAiEU61FY6sZruPUKZECHZAQEJPH29lUzcWFIoC193zMaPAISIjIGOhx5I3Nkq96ODQVVuOD687MxLhNZhFPUTXfnSfTmPaJgUm/UB98o/yQ7KX+VFlQ7692Ihnye2PSFJxJ/tLHnP5An1l2pOdUN6q2qa5voqCoXMvu1yCnHVO6n+nW4a44sVL4b+Ne1l9s24FXxwQxeu7PcLyq2k0UZzBs15RvhnkKn]]>
+    </MoTeC.Note>
    </Controls>
   </Worksheet>
-  <Worksheet Version="200" Name="Slip Angle" LinkTo="Laps" DataDomain="1" LockByGPSTime="0">
+  <Worksheet Version="200" Name="Braking" LinkTo="Laps" LockByGPSTime="0">
    <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,681,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,587,690" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
      <Graphs ActivateChild="Group 5">
-      <Graph Name="Group 6" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="235"/>
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="199"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -177,8 +135,8 @@
         <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 5" ScaleMode="2" ScaleMin="-4" ScaleMax="4">
-       <Edges Mode="0" TopEdge="235" BottomEdge="442"/>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="199" BottomEdge="399"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -191,33 +149,32 @@
         <Trace Id="G Combined" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="100">
-       <Edges Mode="0" TopEdge="442" BottomEdge="536"/>
+      <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="399" BottomEdge="600"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Oversteer Angle">
-        <Trace Id="Wheel Angle" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Oversteer Angle" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
+       <Traces ActiveTrace="Brake">
+        <Trace Id="Brake" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 1" ScaleMode="1" ScaleMin="-10" ScaleMax="10">
-       <Edges Mode="0" TopEdge="536" BottomEdge="800"/>
+      <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="600" BottomEdge="800"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Slip Angle FR">
-        <Trace Id="Slip Angle FL" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Slip Angle FR" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
+       <Traces ActiveTrace="Brake Pressure Front">
+        <Trace Id="Brake Pressure Front" DisplayUnit="bar" DisplayDPS="3" Visible="1"/>
+        <Trace Id="Brake Pressure Rear" DisplayUnit="bar" DisplayDPS="3" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 3" ScaleMode="1" ScaleMin="-10" ScaleMax="10">
+      <Graph Name="Group 5" ScaleMode="1" ScaleMin="-10" ScaleMax="10">
        <Edges Mode="0" TopEdge="800" BottomEdge="1000"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
@@ -225,110 +182,288 @@
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Slip Angle RR">
-        <Trace Id="Slip Angle RL" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Slip Angle RR" DisplayUnit="deg" DisplayDPS="2" Visible="1"/>
+       <Traces ActiveTrace="Tire Slip Long RR">
+        <Trace Id="Tire Slip Long FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
      </Graphs>
      <Cursor Version="1" Style="1" Snap="1"/>
     </MoTeC.TimeDistance>
-    <MoTeC.Scatter Version="100" Name="Scatter" Caption="Lateral Acceleration WRT Front Slip Angle" PosPC="681,0,1000,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Pure Cornering" XChannel="Slip Angle F Unsigned" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Lat Smooth Unsigned" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="64,255,64" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="184.2" BandWidth="13.33" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.23" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.23" Max="77.56" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.56" Max="90.89" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.89" Max="104.22" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="104.22" Max="117.55" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="117.55" Max="130.88" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="130.88" Max="144.21" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="144.21" Max="157.54" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="157.54" Max="170.87" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="170.87" Max="184.2" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="184.2" Max="184.2" Color="255,64,64" Visible="1"/>
+    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="0,690,587,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="0" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="G Long Decel Lap Max">
+        <Trace Id="G Long Decel Lap Max" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Slip Long Braking Lap Max RR">
+        <Trace Id="Tire Slip Long Braking Lap Max FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.Outing>
+    <MoTeC.Scatter Version="100" Name="Scatter (1)" PosPC="587,502,1000,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="0" TileActiveChan="0" TileAutoCols="0" TileCols="1" GatingChannel="Is Braking" XChannel="Brake" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="100" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="0" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="1" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="Braking Force Application" Visible="1" YDelay="0"/>
+     <Trace YChannel="Braking Force Release" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
      </EvenWidthBandAxis>
     </MoTeC.Scatter>
-    <MoTeC.Scatter Version="100" Name="Scatter (1)" Caption="Lateral Acceleration WRT Front Slip Angle" PosPC="681,500,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Pure Cornering" XChannel="Slip Angle R Unsigned" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Lat Smooth Unsigned" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="64,255,64" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="184.2" BandWidth="13.33" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.23" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.23" Max="77.56" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.56" Max="90.89" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.89" Max="104.22" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="104.22" Max="117.55" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="117.55" Max="130.88" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="130.88" Max="144.21" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="144.21" Max="157.54" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="157.54" Max="170.87" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="170.87" Max="184.2" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="184.2" Max="184.2" Color="255,64,64" Visible="1"/>
+    <MoTeC.Scatter Version="100" Name="Scatter (2)" Caption="Brake-Speed Envelope (coloured by brake %)" PosPC="587,0,1000,502" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Braking" XChannel="Speed" ZChannel="Brake" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="1" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="G Long Decel Unsigned" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="255,0,0" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="0" DataMax="85.8334" BandWidth="8.58334" BandCount="10">
+      <ColorBand Flags="2" Min="0" Max="0" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="0" Max="8.58334" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="8.58334" Max="17.1667" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="17.1667" Max="25.75" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="25.75" Max="34.3334" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="34.3334" Max="42.9167" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="42.9167" Max="51.5" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="51.5" Max="60.0834" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="60.0834" Max="68.6667" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="68.6667" Max="77.2501" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="77.2501" Max="85.8334" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="85.8334" Max="85.8334" Color="255,64,64" Visible="1"/>
      </EvenWidthBandAxis>
     </MoTeC.Scatter>
    </Controls>
   </Worksheet>
-  <Worksheet Version="200" Name="Slip Angle Track Map" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Rainbow Track">
-    <MoTeC.RainbowTrack Version="100" Name="Rainbow Track" Caption="Front Slip Angle" PosPC="0,0,500,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1">
-     <TrackMapWindow>
-      <SizeScheme>
-       <SizeSchemeEntry Name="Cursor" INTValue="10"/>
-       <SizeSchemeEntry Name="Detail" INTValue="2"/>
-       <SizeSchemeEntry Name="Material" INTValue="6"/>
-      </SizeScheme>
-     </TrackMapWindow>
-     <ContourChannel ID="Slip Angle F Unsigned" Enabled="1" ScaleMode="1" UnitsMode="0">
-      <EvenWidthBandAxis PaletteMode="1" GradientMode="0" BandChanColor="47,151,255" AxisChanColor="47,151,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="0" DataMax="10" BandWidth="1" BandCount="10">
-       <ColorBand Flags="2" Min="0" Max="0" Color="64,64,255" Visible="1"/>
-       <ColorBand Flags="7" Min="0" Max="1" Color="64,136,255" Visible="1"/>
-       <ColorBand Flags="7" Min="1" Max="2" Color="64,203,255" Visible="1"/>
-       <ColorBand Flags="7" Min="2" Max="3" Color="64,255,236" Visible="1"/>
-       <ColorBand Flags="7" Min="3" Max="4" Color="64,255,169" Visible="1"/>
-       <ColorBand Flags="7" Min="4" Max="5" Color="64,255,98" Visible="1"/>
-       <ColorBand Flags="7" Min="5" Max="6" Color="98,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="6" Max="7" Color="169,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="7" Max="8" Color="236,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="8" Max="9" Color="255,203,64" Visible="1"/>
-       <ColorBand Flags="15" Min="9" Max="10" Color="255,136,64" Visible="1"/>
-       <ColorBand Flags="1" Min="10" Max="10" Color="255,64,64" Visible="1"/>
-      </EvenWidthBandAxis>
-     </ContourChannel>
-    </MoTeC.RainbowTrack>
-    <MoTeC.RainbowTrack Version="100" Name="Rainbow Track (1)" Caption="Rear Slip Angle" PosPC="500,0,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1">
-     <TrackMapWindow>
-      <SizeScheme>
-       <SizeSchemeEntry Name="Cursor" INTValue="10"/>
-       <SizeSchemeEntry Name="Detail" INTValue="2"/>
-       <SizeSchemeEntry Name="Material" INTValue="6"/>
-      </SizeScheme>
-     </TrackMapWindow>
-     <ContourChannel ID="Slip Angle R Unsigned" Enabled="1" ScaleMode="1" UnitsMode="0">
-      <EvenWidthBandAxis PaletteMode="1" GradientMode="0" BandChanColor="186,117,255" AxisChanColor="186,117,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="0" DataMax="10" BandWidth="1" BandCount="10">
-       <ColorBand Flags="2" Min="0" Max="0" Color="64,64,255" Visible="1"/>
-       <ColorBand Flags="7" Min="0" Max="1" Color="64,136,255" Visible="1"/>
-       <ColorBand Flags="7" Min="1" Max="2" Color="64,203,255" Visible="1"/>
-       <ColorBand Flags="7" Min="2" Max="3" Color="64,255,236" Visible="1"/>
-       <ColorBand Flags="7" Min="3" Max="4" Color="64,255,169" Visible="1"/>
-       <ColorBand Flags="7" Min="4" Max="5" Color="64,255,98" Visible="1"/>
-       <ColorBand Flags="7" Min="5" Max="6" Color="98,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="6" Max="7" Color="169,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="7" Max="8" Color="236,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="8" Max="9" Color="255,203,64" Visible="1"/>
-       <ColorBand Flags="15" Min="9" Max="10" Color="255,136,64" Visible="1"/>
-       <ColorBand Flags="1" Min="10" Max="10" Color="255,64,64" Visible="1"/>
-      </EvenWidthBandAxis>
-     </ContourChannel>
-    </MoTeC.RainbowTrack>
-   </Controls>
-  </Worksheet>
-  <Worksheet Version="200" Name="Long Wheel Slip" LinkTo="Laps" DataDomain="1" LockByGPSTime="0">
+  <Worksheet Version="200" Name="Brake Bias" LinkTo="Laps" LockByGPSTime="0">
    <Controls Active="Time/Distance Graph">
-    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,575,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
-     <Graphs ActivateChild="Group 3">
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,587,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 7">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="141"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Speed">
+        <Trace Id="Speed" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="141" BottomEdge="284"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Gear">
+        <Trace Id="Gear" DisplayUnit="" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="284" BottomEdge="428"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="G Long">
+        <Trace Id="G Long" DisplayUnit="G" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="428" BottomEdge="570"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Brake">
+        <Trace Id="Brake" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 5" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="570" BottomEdge="714"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Brake Pressure Rear">
+        <Trace Id="Brake Pressure Front" DisplayUnit="bar" DisplayDPS="3" Visible="1"/>
+        <Trace Id="Brake Pressure Rear" DisplayUnit="bar" DisplayDPS="3" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 6" ScaleMode="1" ScaleMin="0" ScaleMax="100">
+       <Edges Mode="0" TopEdge="714" BottomEdge="857"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Brake Pressure Bias">
+        <Trace Id="Brake Pressure Bias" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 7" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="857" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Slip Long Braking R Avg">
+        <Trace Id="Tire Slip Long Braking F Avg" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking R Avg" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.TimeDistance>
+    <MoTeC.Scatter Version="100" Name="Scatter (1)" Caption="Slip Bias vs. Brake Input" PosPC="587,0,992,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="0" TileActiveChan="0" TileAutoCols="1" TileCols="1" XChannel="Brake" ZChannel="Speed" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="2" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="Tire Slip Long Braking Axle Ratio" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+    <MoTeC.Scatter Version="100" Name="Scatter" Caption="Pressure Bias vs. Brake Input" PosPC="587,500,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="0" TileActiveChan="0" TileAutoCols="1" TileCols="1" XChannel="Brake" ZChannel="Speed" XScaleMode="0" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="2" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="Brake Pressure Bias" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="255,160,32" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+   </Controls>
+  </Worksheet>
+  <Worksheet Version="200" Name="Wheel Slip" LinkTo="Laps" LockByGPSTime="0">
+   <Controls Active="Scatter (1)">
+    <MoTeC.Scatter Version="100" Name="Scatter (1)" Caption="Deceleration vs.Rear Wheel Slip" PosPC="573,0,787,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Braking" XChannel="Tire Slip Long Braking R Avg" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="G Long Unsigned" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+    <MoTeC.Scatter Version="100" Name="Scatter (3)" Caption="Acceleration vs. Front Wheel Slip" PosPC="787,500,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Throttle" XChannel="Tire Slip Long Accel F Avg" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="G Long Accel" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+    <MoTeC.Scatter Version="100" Name="Scatter" Caption="Deceleration vs.Front Wheel Slip" PosPC="787,0,1000,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Braking" XChannel="Tire Slip Long Braking F Avg" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="G Long Unsigned" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+    <MoTeC.Scatter Version="100" Name="Scatter (2)" Caption="Acceleration vs. Rear Wheel Slip" PosPC="573,500,787,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="0" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Throttle" XChannel="Tire Slip Long Accel R Avg" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
+     <Trace YChannel="G Long Accel" Visible="1" YDelay="0"/>
+     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="61.1352" DataMax="309.438" BandWidth="24.8303" BandCount="10">
+      <ColorBand Flags="2" Min="61.1352" Max="61.1352" Color="64,64,255" Visible="1"/>
+      <ColorBand Flags="7" Min="61.1352" Max="85.9654" Color="64,136,255" Visible="1"/>
+      <ColorBand Flags="7" Min="85.9654" Max="110.796" Color="64,203,255" Visible="1"/>
+      <ColorBand Flags="7" Min="110.796" Max="135.626" Color="64,255,236" Visible="1"/>
+      <ColorBand Flags="7" Min="135.626" Max="160.456" Color="64,255,169" Visible="1"/>
+      <ColorBand Flags="7" Min="160.456" Max="185.286" Color="64,255,98" Visible="1"/>
+      <ColorBand Flags="7" Min="185.286" Max="210.117" Color="98,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="210.117" Max="234.947" Color="169,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="234.947" Max="259.777" Color="236,255,64" Visible="1"/>
+      <ColorBand Flags="7" Min="259.777" Max="284.607" Color="255,203,64" Visible="1"/>
+      <ColorBand Flags="15" Min="284.607" Max="309.438" Color="255,136,64" Visible="1"/>
+      <ColorBand Flags="1" Min="309.438" Max="309.438" Color="255,64,64" Visible="1"/>
+     </EvenWidthBandAxis>
+    </MoTeC.Scatter>
+    <MoTeC.TimeDistance Version="100" Name="Time/Distance Graph" PosPC="0,0,573,682" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="1" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="Outings:Laps:Track Sections:Default" BandMode="1" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 9">
       <Graph Name="Group 6" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="0" BottomEdge="190"/>
+       <Edges Mode="0" TopEdge="0" BottomEdge="277"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -340,7 +475,7 @@
        </Traces>
       </Graph>
       <Graph Name="Group 5" ScaleMode="2" ScaleMin="-4" ScaleMax="4">
-       <Edges Mode="0" TopEdge="190" BottomEdge="354"/>
+       <Edges Mode="0" TopEdge="277" BottomEdge="517"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -353,7 +488,7 @@
        </Traces>
       </Graph>
       <Graph Name="Group 2" ScaleMode="1" ScaleMin="0" ScaleMax="100">
-       <Edges Mode="0" TopEdge="354" BottomEdge="429"/>
+       <Edges Mode="0" TopEdge="517" BottomEdge="626"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
@@ -365,174 +500,59 @@
         <Trace Id="Throttle" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
-      <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
-       <Edges Mode="0" TopEdge="429" BottomEdge="493"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="ABS">
-        <Trace Id="TC" DisplayUnit="" DisplayDPS="2" Visible="1"/>
-        <Trace Id="ABS" DisplayUnit="" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
-      <Graph Name="Group 1" ScaleMode="1" ScaleMin="-50" ScaleMax="50">
-       <Edges Mode="0" TopEdge="493" BottomEdge="745"/>
-       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
-       <Lines>
-        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
-        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
-        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
-       </Lines>
-       <Traces ActiveTrace="Rel Wheel Speed RR">
-        <Trace Id="Rel Wheel Speed FL" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Rel Wheel Speed FR" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Rel Wheel Speed RL" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Rel Wheel Speed RR" DisplayUnit="km/h" DisplayDPS="2" Visible="1"/>
-       </Traces>
-      </Graph>
       <Graph Name="Group 9" ScaleMode="1" ScaleMin="-20" ScaleMax="20">
-       <Edges Mode="0" TopEdge="745" BottomEdge="1000"/>
+       <Edges Mode="0" TopEdge="626" BottomEdge="1000"/>
        <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
        <Lines>
         <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
         <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
-       <Traces ActiveTrace="Slip Long RR">
-        <Trace Id="Slip Long FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Slip Long FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Slip Long RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
-        <Trace Id="Slip Long RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       <Traces ActiveTrace="Tire Slip Long RR">
+        <Trace Id="Tire Slip Long FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
      </Graphs>
      <Cursor Version="1" Style="1" Snap="1"/>
     </MoTeC.TimeDistance>
-    <MoTeC.Scatter Version="100" Name="Scatter" Caption="Deceleration WRT Front Wheel Slip" PosPC="575,0,788,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Braking" XChannel="Slip Long Braking F" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Long Unsigned" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="182.6" BandWidth="13.17" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.07" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.07" Max="77.24" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.24" Max="90.41" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.41" Max="103.58" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="103.58" Max="116.75" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="116.75" Max="129.92" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="129.92" Max="143.09" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="143.09" Max="156.26" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="156.26" Max="169.43" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="169.43" Max="182.6" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="182.6" Max="182.6" Color="255,64,64" Visible="1"/>
-     </EvenWidthBandAxis>
-    </MoTeC.Scatter>
-    <MoTeC.Scatter Version="100" Name="Scatter (1)" Caption="Deceleration WRT Rear Wheel Slip" PosPC="788,0,1000,500" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Is Braking" XChannel="Slip Long Braking R" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Long Unsigned" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="182.6" BandWidth="13.17" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.07" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.07" Max="77.24" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.24" Max="90.41" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.41" Max="103.58" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="103.58" Max="116.75" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="116.75" Max="129.92" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="129.92" Max="143.09" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="143.09" Max="156.26" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="156.26" Max="169.43" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="169.43" Max="182.6" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="182.6" Max="182.6" Color="255,64,64" Visible="1"/>
-     </EvenWidthBandAxis>
-    </MoTeC.Scatter>
-    <MoTeC.Scatter Version="100" Name="Scatter (3)" Caption="Acceleration WRT Front Wheel Slip" PosPC="575,500,788,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Throttle" XChannel="Slip Long Accel F" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Long Accel" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="182.6" BandWidth="13.17" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.07" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.07" Max="77.24" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.24" Max="90.41" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.41" Max="103.58" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="103.58" Max="116.75" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="116.75" Max="129.92" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="129.92" Max="143.09" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="143.09" Max="156.26" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="156.26" Max="169.43" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="169.43" Max="182.6" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="182.6" Max="182.6" Color="255,64,64" Visible="1"/>
-     </EvenWidthBandAxis>
-    </MoTeC.Scatter>
-    <MoTeC.Scatter Version="100" Name="Scatter (2)" Caption="Acceleration WRT Rear Wheel Slip" PosPC="788,500,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ActiveTrace="0" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="1" GatingChannel="Throttle" XChannel="Slip Long Accel R" ZChannel="Speed" XScaleMode="1" XScaleMin="0" XScaleMax="10" YScaleMode="0" ZScaleMode="0" ShowPoints="1" ShowDensity="0" DensityBins="50" DensityFillColorMode="1" DensityFillColor1="64,64,255" DensityFillColor2="255,64,64" IntervalStat="0" IntervalStat.BinWidth="100" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="1" CursorStyle="3" CursorSlope="0" CursorExtent="0" RegressionType="0" RegressionParam="0" RegressionZero="0" RegressionDigits="3">
-     <Trace YChannel="G Long Accel" Visible="1" YDelay="0"/>
-     <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="47,151,255" AxisChanColor="43,255,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="1" DataMin="50.9" DataMax="182.6" BandWidth="13.17" BandCount="10">
-      <ColorBand Flags="2" Min="50.9" Max="50.9" Color="64,64,255" Visible="1"/>
-      <ColorBand Flags="7" Min="50.9" Max="64.07" Color="64,136,255" Visible="1"/>
-      <ColorBand Flags="7" Min="64.07" Max="77.24" Color="64,203,255" Visible="1"/>
-      <ColorBand Flags="7" Min="77.24" Max="90.41" Color="64,255,236" Visible="1"/>
-      <ColorBand Flags="7" Min="90.41" Max="103.58" Color="64,255,169" Visible="1"/>
-      <ColorBand Flags="7" Min="103.58" Max="116.75" Color="64,255,98" Visible="1"/>
-      <ColorBand Flags="7" Min="116.75" Max="129.92" Color="98,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="129.92" Max="143.09" Color="169,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="143.09" Max="156.26" Color="236,255,64" Visible="1"/>
-      <ColorBand Flags="7" Min="156.26" Max="169.43" Color="255,203,64" Visible="1"/>
-      <ColorBand Flags="15" Min="169.43" Max="182.6" Color="255,136,64" Visible="1"/>
-      <ColorBand Flags="1" Min="182.6" Max="182.6" Color="255,64,64" Visible="1"/>
-     </EvenWidthBandAxis>
-    </MoTeC.Scatter>
-   </Controls>
-  </Worksheet>
-  <Worksheet Version="200" Name="Long Slip Track Map" LinkTo="Laps" LockByGPSTime="0">
-   <Controls Active="Rainbow Track">
-    <MoTeC.RainbowTrack Version="100" Name="Rainbow Track" Caption="Front Slip" PosPC="500,0,1000,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1">
-     <TrackMapWindow>
-      <SizeScheme>
-       <SizeSchemeEntry Name="Cursor" INTValue="10"/>
-       <SizeSchemeEntry Name="Detail" INTValue="2"/>
-       <SizeSchemeEntry Name="Material" INTValue="6"/>
-      </SizeScheme>
-     </TrackMapWindow>
-     <ContourChannel ID="Slip Long F" Enabled="1" ScaleMode="1" UnitsMode="0">
-      <EvenWidthBandAxis PaletteMode="1" GradientMode="0" BandChanColor="47,151,255" AxisChanColor="47,151,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="0" DataMin="-10" DataMax="10" BandWidth="2" BandCount="10">
-       <ColorBand Flags="2" Min="-10" Max="-10" Color="64,64,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-10" Max="-8" Color="64,136,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-8" Max="-6" Color="64,203,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-6" Max="-4" Color="64,255,236" Visible="1"/>
-       <ColorBand Flags="7" Min="-4" Max="-2" Color="64,255,169" Visible="1"/>
-       <ColorBand Flags="7" Min="-2" Max="0" Color="64,255,98" Visible="1"/>
-       <ColorBand Flags="7" Min="0" Max="2" Color="98,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="2" Max="4" Color="169,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="4" Max="6" Color="236,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="6" Max="8" Color="255,203,64" Visible="1"/>
-       <ColorBand Flags="15" Min="8" Max="10" Color="255,136,64" Visible="1"/>
-       <ColorBand Flags="1" Min="10" Max="10" Color="255,64,64" Visible="1"/>
-      </EvenWidthBandAxis>
-     </ContourChannel>
-    </MoTeC.RainbowTrack>
-    <MoTeC.RainbowTrack Version="100" Name="Rainbow Track (2)" Caption="Rear Slip" PosPC="0,0,500,1000" ShowCaption="1" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" ShowSectColors="1" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1">
-     <TrackMapWindow>
-      <SizeScheme>
-       <SizeSchemeEntry Name="Cursor" INTValue="10"/>
-       <SizeSchemeEntry Name="Detail" INTValue="2"/>
-       <SizeSchemeEntry Name="Material" INTValue="6"/>
-      </SizeScheme>
-     </TrackMapWindow>
-     <ContourChannel ID="Slip Long R" Enabled="1" ScaleMode="1" UnitsMode="0">
-      <EvenWidthBandAxis PaletteMode="1" GradientMode="0" BandChanColor="186,117,255" AxisChanColor="186,117,255" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" Continuous="0" BandMode="0" DataMin="-10" DataMax="10" BandWidth="2" BandCount="10">
-       <ColorBand Flags="2" Min="-10" Max="-10" Color="64,64,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-10" Max="-8" Color="64,136,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-8" Max="-6" Color="64,203,255" Visible="1"/>
-       <ColorBand Flags="7" Min="-6" Max="-4" Color="64,255,236" Visible="1"/>
-       <ColorBand Flags="7" Min="-4" Max="-2" Color="64,255,169" Visible="1"/>
-       <ColorBand Flags="7" Min="-2" Max="0" Color="64,255,98" Visible="1"/>
-       <ColorBand Flags="7" Min="0" Max="2" Color="98,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="2" Max="4" Color="169,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="4" Max="6" Color="236,255,64" Visible="1"/>
-       <ColorBand Flags="7" Min="6" Max="8" Color="255,203,64" Visible="1"/>
-       <ColorBand Flags="15" Min="8" Max="10" Color="255,136,64" Visible="1"/>
-       <ColorBand Flags="1" Min="10" Max="10" Color="255,64,64" Visible="1"/>
-      </EvenWidthBandAxis>
-     </ContourChannel>
-    </MoTeC.RainbowTrack>
+    <MoTeC.Outing Version="100" Name="Outing Time/Distance Graph" EnableOverlays="0" PosPC="0,682,573,1000" ShowCaption="0" AutoCaption="0" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" TelemetryZoom="0" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowGridLines="1" ShowXAxis="0" ShowXAxisScrollBar="0" ShowYAxis="0" ShowYAxisScrollBar="0" ShowMarkers="1" ShowVSP="0" ShowDeviveEvents="1" ShowBands="0" TOD.Show="0" TOD.Format.Time="%X" TOD.Format.Date="%d %b %Y" TOD.UTC="UTC Time" TOD.Offset.Type="0" TOD.Offset.Mins="0" TOD.TZ.Show="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+     <Graphs ActivateChild="Group 2">
+      <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="0" BottomEdge="500"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Slip Long Braking Lap Max RR">
+        <Trace Id="Tire Slip Long Braking Lap Max FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Braking Lap Max RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+      <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+       <Edges Mode="0" TopEdge="500" BottomEdge="1000"/>
+       <Edges Mode="1" TopEdge="0" BottomEdge="1000"/>
+       <Lines>
+        <Line Index="0" Enabled="1" Value="0" Color="210,210,210"/>
+        <Line Index="1" Enabled="0" Value="0" Color="0,0,248"/>
+        <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
+       </Lines>
+       <Traces ActiveTrace="Tire Slip Long Accel Lap Max RR">
+        <Trace Id="Tire Slip Long Accel Lap Max FL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Accel Lap Max FR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Accel Lap Max RL" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Slip Long Accel Lap Max RR" DisplayUnit="%" DisplayDPS="2" Visible="1"/>
+       </Traces>
+      </Graph>
+     </Graphs>
+     <Cursor Version="1" Style="1" Snap="1"/>
+    </MoTeC.Outing>
    </Controls>
   </Worksheet>
  </Worksheets>

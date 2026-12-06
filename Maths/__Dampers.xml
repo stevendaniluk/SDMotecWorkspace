@@ -29,5 +29,6 @@
   <MathExpression Id="Damper Rate RC Unsigned" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="abs('Damper Rate RC' [mm/s])" SampleRate="0" Unit="mm/s"/>
   <MathExpression Id="Damper Rate F Avg" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="('Damper Rate FL Unsigned' [mm/s] + 'Damper Rate FR Unsigned' [mm/s]) / 2" SampleRate="0" Unit="mm/s"/>
   <MathExpression Id="Damper Rate R Avg" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="('Damper Rate RL Unsigned' [mm/s] + 'Damper Rate RR Unsigned' [mm/s]) / 2" SampleRate="0" Unit="mm/s"/>
+  <MathExpression Id="Damper Rate Avg" DisplayUnit="mm/s" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="('Damper Rate F Avg' [mm/s] + 'Damper Rate R Avg' [mm/s]) / 2" SampleRate="0" Unit="mm/s"/>
  </MathItems>
 </Maths>

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<Maths Locale="English_United States.1252" DefaultLocale="C" Id="__Utils">
+ <MathConstants>
+  <MathConstant Name="PI" Value="3.14159265" Unit=""/>
+ </MathConstants>
+ <MathItems>
+  <MathExpression Comment="Helper signal that is always 1" Id="Unit Signal" DisplayDPS="2" DisplayColorIndex="7" Interpolate="1" Script="is_finite(1)" SampleRate="100" Unit=""/>
+ </MathItems>
+</Maths>
