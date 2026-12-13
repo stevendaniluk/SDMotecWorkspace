@@ -136,9 +136,9 @@
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
        <Traces ActiveTrace="Tire Surface Temp Outer RR">
-        <Trace Id="Tire Surface Temp Inner RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
-        <Trace Id="Tire Surface Temp Middle RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
-        <Trace Id="Tire Surface Temp Outer RR" DisplayUnit="C" DisplayDPS="1" Visible="1"/>
+        <Trace Id="Tire Surface Temp Inner RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer RR" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
      </Graphs>
@@ -169,9 +169,9 @@
         <Line Index="2" Enabled="0" Value="0" Color="248,0,0"/>
        </Lines>
        <Traces ActiveTrace="Tire Surface Temp Outer RL">
-        <Trace Id="Tire Surface Temp Inner RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
-        <Trace Id="Tire Surface Temp Middle RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
-        <Trace Id="Tire Surface Temp Outer RL" DisplayUnit="C" DisplayDPS="0" Visible="1"/>
+        <Trace Id="Tire Surface Temp Inner RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Middle RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
+        <Trace Id="Tire Surface Temp Outer RL" DisplayUnit="C" DisplayDPS="2" Visible="1"/>
        </Traces>
       </Graph>
      </Graphs>

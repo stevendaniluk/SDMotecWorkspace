@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Maths Locale="English_United States.1252" DefaultLocale="C" Id="Sim - iRacing">
+<Maths Locale="English_United States.1252" DefaultLocale="C" Id="Sim - iRacing" Flags="703">
  <MathConstants>
   <MathConstant Name="Fuel Derivative Dt" Value="1" Unit="s"/>
  </MathConstants>
@@ -53,9 +53,6 @@
   <MathExpression Id="Ride Height FR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="'Ride Height FR' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Ride Height RL" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="'Ride Height RL' [mm]" SampleRate="0" Unit="mm"/>
   <MathExpression Id="Ride Height RR" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'Ride Height RR' [mm]" SampleRate="0" Unit="mm"/>
-  <MathExpression Id="Ride Height F" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="0.5 * smooth('Ride Height FL' [m] + 'Ride Height FR' [m], 0.2)" SampleRate="0" Unit="m"/>
-  <MathExpression Id="Ride Height R" DisplayUnit="mm" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="0.5 * smooth('Ride Height RL' [m] + 'Ride Height RR' [m], 0.2)
-" SampleRate="0" Unit="m"/>
   <MathExpression Id="Speed" DisplayUnit="km/h" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'Speed' [km/h]" SampleRate="0" Unit="km/h"/>
   <MathExpression Comment="+ve turns right" Id="Steer Angle" DisplayUnit="rad" DisplayDPS="2" DisplayColorIndex="2" Interpolate="1" Script="-'SteeringWheelAngle' [rad]" SampleRate="0" Unit="rad"/>
   <MathExpression Id="Temp Air" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="'AirTemp' [C]" SampleRate="0" Unit="C"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Maths Locale="English_United States.1252" DefaultLocale="C" Id="__Brakes">
  <MathItems>
-  <MathExpression Id="Brake Pressure Bias" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" EnumerationName="" Script="'Brake Pressure Front' [bar] / ('Brake Pressure Front' [bar] + 'Brake Pressure Rear' [bar])" SampleRate="0" Unit="ratio"/>
+  <MathExpression Id="Brake Pressure Bias" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="1" Interpolate="1" Script="'Brake Pressure Front' [bar] / ('Brake Pressure Front' [bar] + 'Brake Pressure Rear' [bar])" SampleRate="0" Unit="ratio"/>
   <MathExpression Id="Brake Bias Lap Avg" DisplayUnit="%" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="stat_mean('Brake Bias' [%], 1, range_change(&quot;Outings:Laps&quot;))" SampleRate="0" Unit="%"/>
   <MathExpression Id="Brake Temp F" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="4" Interpolate="1" Script="('Brake Temp FL' [C] + 'Brake Temp FR' [C]) / 2" SampleRate="0" Unit="C"/>
   <MathExpression Id="Brake Temp R" DisplayUnit="C" DisplayDPS="2" DisplayColorIndex="5" Interpolate="1" Script="('Brake Temp RL' [C] + 'Brake Temp RR' [C]) / 2" SampleRate="0" Unit="C"/>

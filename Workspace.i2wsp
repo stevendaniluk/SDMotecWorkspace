@@ -3,16 +3,10 @@
  <Resources/>
  <LatGTrackGen LateralGChannel="G Lat" InverseLateralG="1"/>
  <DataSelect SelectFastestOnLoad="1" DefaultShowDisabled="0" MainColorSource="0">
-  <Explore HRef="Y:\Sim Racing\iRacing\porsche_963"/>
-  <DataSources>
-   <LoggedDataSource Name="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld"/>
-  </DataSources>
-  <View Name="Laps" Color="128,240,0" View="Laps">
-   <Main Range.Id="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld::::Lap 4"/>
-  </View>
-  <View Name="Outings" Color="240,128,0" View="Outings">
-   <Main Range.Id="Y:\Sim Racing\iRacing\porsche_963\porsche963gtp_spa 2024 up 2026-12-05 15-14-55_Stint_2.ld::::11:14:55 PM, baseline.sto "/>
-  </View>
+  <Explore HRef="Z:\car_logs\Exige\2024_05_26_Sonoma"/>
+  <DataSources/>
+  <View Name="Laps" Color="128,240,0" View="Laps"/>
+  <View Name="Outings" Color="240,128,0" View="Outings"/>
  </DataSelect>
  <ChannelsWindow/>
  <CAN/>
