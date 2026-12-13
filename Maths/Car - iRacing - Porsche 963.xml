@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<Maths Locale="English_United States.1252" DefaultLocale="C" Id="Car - iRacing - Porsche 963" Condition="'Vehicle Id' == &quot;porsche963gtp&quot;">
+ <MathConstants>
+  <MathConstant Name="Mass" Value="1187" Unit="kg"/>
+  <MathConstant Name="Track Front" Value="1.710" Unit="m" Comment="From 2000mm width and 290mm front tire width"/>
+  <MathConstant Name="Track Rear" Value="1.660" Unit="m" Comment="From 2000mm width and 340mm front tire width"/>
+  <MathConstant Name="Wheelbase" Value="3.148" Unit="m"/>
+ </MathConstants>
+ <MathItems>
+  <MathExpression Comment="Fitted from ~50 km/h driving on Centripetal circuit." Id="Steer Ratio" DisplayUnit="ratio" DisplayDPS="2" DisplayColorIndex="0" Interpolate="1" Script="0.00009856 * power(min('Steer Angle Unsigned' [deg], 100), 2) + -0.02339 * min('Steer Angle Unsigned' [deg], 100) + 19.38" SampleRate="0" Unit="ratio"/>
+ </MathItems>
+</Maths>
